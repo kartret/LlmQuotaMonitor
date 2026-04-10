@@ -1,0 +1,19 @@
+{
+    "report_time": "17:00",
+    "apis": {
+        "openai": {
+            "api_key": "YOUR_OPENAI_API_KEY",
+            "enabled": true
+        },
+        "anthropic": {
+            "api_key": "YOUR_ANTHROPIC_ADMIN_KEY",
+            "organization_id": "YOUR_ORGANIZATION_ID",
+            "enabled": true
+        },
+        "gemini": {
+            "api_key": "YOUR_GEMINI_API_KEY",
+            "project_id": "YOUR_GCP_PROJECT_ID",
+            "enabled": true
+        }
+    }
+}\n
