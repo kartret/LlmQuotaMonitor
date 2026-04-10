@@ -46,9 +46,14 @@ def on_exit(icon, item):
 
 def setup_tray():
     config = load_config()
-    report_time = config.get("report_time", "17:00")
-    
-    schedule.every().day.at(report_time).do(job)
+    # Handle multiple report times
+    report_times = config.get("report_times", [])
+    if not report_times:
+        report_times = [config.get("report_time", "17:00")]
+    if isinstance(report_times, str):
+        report_times = [report_times]
+    for t_str in report_times:
+        schedule.every().day.at(t_str).do(job)
     
     t = threading.Thread(target=run_schedule, daemon=True)
     t.start()

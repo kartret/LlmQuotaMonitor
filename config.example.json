@@ -1,5 +1,9 @@
 {
-    "report_time": "17:00",
+    "report_times": [
+        "10:00",
+        "14:00",
+        "17:00"
+    ],
     "apis": {
         "openai": {
             "api_key": "YOUR_OPENAI_API_KEY",
